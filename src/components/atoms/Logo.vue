@@ -12,7 +12,7 @@ defineProps({
 </script>
 
 <template>
-    <img class="comp" :src=source :alt=text >
+    <img class="comp" :src="source" :alt="text" :title="text" />
 </template>
 
 

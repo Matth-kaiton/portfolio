@@ -1,58 +1,89 @@
 {
-    "aboutMe": [
-        "Après plusieurs années en tant que pâtissier, j'ai décidé d'opérer une reconversion professionnelle vers le développement informatique.",
-        "Passionné d'informatique depuis longtemps, j'ai découvert dans le code un univers stimulant où la logique rencontre la créativité.",
-        "Actuellement en Bachelor informatique, je me forme au développement web et à la conception d'applications.",
-        "J'aime créer des projets concrets, optimiser mes solutions et apprendre continuellement de nouvelles technologies.",
-        "Motivé et impliqué, je construis progressivement mon avenir professionnel dans le développement. " 
-    ],
-    "training" : [
-        {
-            "name" : "Bachelor informatique",
-            "location" : "Ynov Campus à Lyon",
-            "level" : "Bac +3",
-            "years" : "2024 - 2027"
-        },
-        {
-            "name" : "Bac pro systèmes numérique",
-            "location" : "SEPR à Lyon",
-            "level" : "Bac",
-            "years" : "2021 - 2024"
-        }
-    ],
-    "competence" : [
-        {
-            "icon" : "/logo/css.webp",
-            "text" : "css"
-        },
-        {
-            "icon" : "/logo/golang.webp",
-            "text" : "golang"
-        },
-        {
-            "icon" : "/logo/html.webp",
-            "text" : "html"
-        },
-        {
-            "icon" : "/logo/js.webp",
-            "text" : "javaScript"
-        },
-        {
-            "icon" : "/logo/php.webp",
-            "text" : "php"
-        },
-        {
-            "icon" : "/logo/python.webp",
-            "text" : "python"
-        },
-        {
-            "icon" : "/logo/sql.webp",
-            "text" : "sql"
-        },
-        {
-            "icon" : "/logo/vue.webp",
-            "text" : "vue"
-        }
-    ]
-
+  "aboutMe": [
+    "Après plusieurs années en tant que pâtissier, j'ai décidé d'opérer une reconversion professionnelle vers le développement informatique.",
+    "Passionné d'informatique depuis longtemps, j'ai découvert dans le code un univers stimulant où la logique rencontre la créativité.",
+    "Actuellement en Bachelor informatique, je me forme au développement web et à la conception d'applications.",
+    "J'aime créer des projets concrets, optimiser mes solutions et apprendre continuellement de nouvelles technologies.",
+    "Motivé et impliqué, je construis progressivement mon avenir professionnel dans le développement. "
+  ],
+  "training": [
+    {
+      "name": "Bachelor informatique",
+      "location": "Ynov Campus à Lyon",
+      "level": "Bac +3",
+      "years": "2024 - 2027"
+    },
+    {
+      "name": "Bac pro systèmes numérique",
+      "location": "SEPR à Lyon",
+      "level": "Bac",
+      "years": "2021 - 2024"
+    }
+  ],
+  "competence": [
+    {
+      "icon": "/logo/angular.svg",
+      "text": "angular"
+    },
+    {
+      "icon": "/logo/csharp.svg",
+      "text": "c#"
+    },
+    {
+      "icon": "/logo/css.webp",
+      "text": "css"
+    },
+    {
+      "icon": "/logo/docker.svg",
+      "text": "docker"
+    },
+    {
+      "icon": "/logo/golang.webp",
+      "text": "golang"
+    },
+    {
+      "icon": "/logo/html.webp",
+      "text": "html"
+    },
+    {
+      "icon": "/logo/js.webp",
+      "text": "javaScript"
+    },
+    {
+      "icon": "/logo/laravel.svg",
+      "text": "laravel"
+    },
+    {
+      "icon": "/logo/nextjs.svg",
+      "text": "next.js"
+    },
+    {
+      "icon": "/logo/php.webp",
+      "text": "php"
+    },
+    {
+      "icon": "/logo/python.webp",
+      "text": "python"
+    },
+    {
+      "icon": "/logo/react.svg",
+      "text": "react"
+    },
+    {
+      "icon": "/logo/sql.webp",
+      "text": "sql"
+    },
+    {
+      "icon": "/logo/symfony.svg",
+      "text": "symfony"
+    },
+    {
+      "icon": "/logo/typescript.svg",
+      "text": "typeScript"
+    },
+    {
+      "icon": "/logo/vue.webp",
+      "text": "vue"
+    }
+  ]
 }
