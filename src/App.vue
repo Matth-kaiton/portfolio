@@ -1,83 +1,80 @@
 <script setup>
-  import './assets/main.css'
-  import Card from './components/molecules/Card.vue';
-  import Contact from './components/molecules/Contact.vue';
-  import Intro from './components/molecules/Intro.vue';
-  import Spliter from './components/molecules/Spliter.vue';
-  import projects from "@/data/projects.json";
-  import content from "@/data/content.json";
-  import Training from './components/molecules/Training.vue';
-  import Logo from './components/atoms/Logo.vue';
+import "./assets/main.css";
+import Card from "./components/molecules/Card.vue";
+import Contact from "./components/molecules/Contact.vue";
+import Intro from "./components/molecules/Intro.vue";
+import Spliter from "./components/molecules/Spliter.vue";
+import projects from "@/data/projects.json";
+import content from "@/data/content.json";
+import Training from "./components/molecules/Training.vue";
+import Logo from "./components/atoms/Logo.vue";
 </script>
 
 <template>
-    <header>
-    </header>
-    <main>
-      <h1>Portfolio Matthias DUMAS</h1>
-      <Intro/>
-      <Spliter/>
-      <h2>Formation</h2>
-      <section class="wrapTraining">
-        <Training
-          v-for="train in content.training"
-          :title=train.name
-          :location=train.location
-          :level=train.level
-          :years=train.years
-          />
-      </section>
-      <h2>Compétences</h2>
-      <section class="competence">
-        <Logo
-        v-for="logo in content.competence" 
+  <header></header>
+  <main>
+    <h1>Portfolio Matthias DUMAS</h1>
+    <Intro />
+    <Spliter />
+    <h2>Projets</h2>
+    <section class="projects">
+      <Card
+        v-for="project in projects"
+        :title="project.title"
+        :content="project.content"
+        :webp="project.webp"
+        :img="project.img"
+        :alt="project.alt"
+        :techno="project.techno"
+        :date="project.date"
+        :gitUrl="project.gitUrl"
+        :siteUrl="project.siteUrl"
+      />
+    </section>
+    <Spliter />
+    <h2>Compétences</h2>
+    <section class="competence">
+      <Logo
+        v-for="logo in content.competence"
         :source="logo.icon"
         :text="logo.text"
-        />
-      </section>
-      <Spliter/>
-      <h2>Projets</h2>
-      <section class="projects">
-        <Card 
-        v-for="project in projects"
-        :title=project.title
-        :content=project.content
-        :webp=project.webp
-        :img=project.img
-        :alt=project.alt
-        :techno=project.techno
-        :date=project.date
-        :gitUrl=project.gitUrl
-        />
-      </section>
-    </main>
+      />
+    </section>
+    <h2>Formation</h2>
+    <section class="wrapTraining">
+      <Training
+        v-for="train in content.training"
+        :title="train.name"
+        :location="train.location"
+        :level="train.level"
+        :years="train.years"
+      />
+    </section>
+  </main>
 </template>
 
 <style scoped>
-
 header {
   display: flex;
   width: 100%;
-  flex-direction: column ;
+  flex-direction: column;
   line-height: 1.5;
   padding: 0px;
   margin: auto;
 }
 
-main{
-  flex:1;
+main {
+  flex: 1;
   width: 100%;
   padding: 30px 0px;
   gap: 1rem;
 }
 
-.wrapTraining{
+.wrapTraining {
   display: flex;
   flex-direction: column;
   gap: 1rem;
 }
-
-
 
 @media (min-width: 1024px) {
   header .wrapper {
@@ -86,7 +83,7 @@ main{
     flex-wrap: wrap;
   }
 
-  .wrapTraining{
+  .wrapTraining {
     flex-direction: row;
     gap: 1rem;
   }

@@ -1,42 +1,63 @@
 [
-    {
-        "title" : "Dorov",
-        "content" : "Jeu d'horreur fait en groupe, le joueur doit s'échapper d'une île en résolvant des énigmes et en évitant les dangers qui la peuplent.",
-        "webp" : "/project/dorov.avif",
-        "img" : "/project/logo_test.jpg",
-        "alt" : "",
-        "techno" : ["Unreal Engine", "C#"],
-        "date" : "2024 - 2025",
-        "gitUrl": "https://github.com/DamienRouzeau/Dorov.git"
-    },
-    {
-        "title" : "Forum",
-        "content" : "Forum de discussion en ligne, permettant aux utilisateurs de créer des sujets de discussion et d'y répondre sur le thème de l'escalade.",
-        "webp" : "/project/forum.avif",
-        "img" : "/project/logo_test.jpg",
-        "alt" : "",
-        "techno": ["Golang","html","tailwind css"],
-        "date" : "Mai 2025",
-        "gitUrl": "https://github.com/corentin-cpp/Forum.git"
-    },
-    {
-        "title" : "GroupiTracker",
-        "content" : "Jeu où l'on doit trouver une bombe et la désarmer. Vous récoltez des indices à chaque mini jeu.",
-        "webp" : "/project/groupiTracker.avif",
-        "img" : "/project/logo_test.jpg",
-        "alt" : "",
-        "techno": ["javascript", "html", "css"],
-        "date": "Fevrier 2025",
-        "gitUrl": "https://github.com/Lyon-Ynov-Campus/ymmersion-java-ahmed-matthias.git"
-    },
-    {
-        "title" : "Jeu du pendu",
-        "content" : "Un jeu du pendu en web premier projet réalisé de la formation de développeur.",
-        "webp" : "/project/hangmanWeb.avif",
-        "img" : "/project/logo_test.jpg",
-        "alt" : "",
-        "techno": ["Golang","html","css"],
-        "date": "Décembre 2024",
-        "gitUrl": "https://github.com/Matth-kaiton/Hangman_Web_Matthias.DUMAS.git"
-    }
+  {
+    "title": "Dorov",
+    "content": "Jeu d'horreur fait en groupe, le joueur doit s'échapper d'une île en résolvant des énigmes et en évitant les dangers qui la peuplent.",
+    "webp": "/project/dorov.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["Unreal Engine", "C#"],
+    "date": "2024 - 2025",
+    "gitUrl": "https://github.com/DamienRouzeau/Dorov.git"
+  },
+  {
+    "title": "Forum",
+    "content": "Forum de discussion en ligne, permettant aux utilisateurs de créer des sujets de discussion et d'y répondre sur le thème de l'escalade.",
+    "webp": "/project/forum.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["Golang", "html", "tailwind css"],
+    "date": "Mai 2025",
+    "gitUrl": "https://github.com/corentin-cpp/Forum.git"
+  },
+  {
+    "title": "GroupiTracker",
+    "content": "Jeu où l'on doit trouver une bombe et la désarmer. Vous récoltez des indices à chaque mini jeu.",
+    "webp": "/project/groupiTracker.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["javascript", "html", "css"],
+    "date": "Fevrier 2025",
+    "gitUrl": "https://github.com/Lyon-Ynov-Campus/ymmersion-java-ahmed-matthias.git"
+  },
+  {
+    "title": "Site Le Geai",
+    "content": "Le site e-commerce de l'entreprise avec sa liseuse en ligne. Le projet incluait également une bibliothèque pour ses utilisateurs.",
+    "webp": "/project/logoLeGeai.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["php Laravel", "TS Angular", "css", "Mysql"],
+    "date": "Fevrier 2026",
+    "gitUrl": ""
+  },
+  {
+    "title": "Noesis Élite",
+    "content": "Application de prospection pour les commerciaux : elle leur propose régulièrement de nouvelles cibles adaptées à l'offre de leur entreprise.",
+    "webp": "/project/noesis.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["Symfony", "Next.js", "Python", "PostgreSQL"],
+    "date": "Depuis juillet 2026",
+    "gitUrl": "",
+    "siteUrl": "https://www.noesiselite.com/"
+  },
+  {
+    "title": "StockView",
+    "content": "Application de gestion de stock : suivi des entrées et sorties, historique des mouvements et alertes de stock bas.",
+    "webp": "/project/stockView.avif",
+    "img": "/project/logo_test.jpg",
+    "alt": "",
+    "techno": ["Symfony", "React", "PostgreSQL", "Docker"],
+    "date": "Décembre 2026",
+    "gitUrl": "https://github.com/Matth-kaiton/stockView.git"
+  }
 ]
